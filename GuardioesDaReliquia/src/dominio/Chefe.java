@@ -1,9 +1,8 @@
 package dominio;
-/** Inimigo do tipo Chefe. */
+
+/** Chefe causa dano forte no ultimo encontro. */
 public class Chefe extends Inimigo {
-    public Chefe() { super("Chefe", 110, 17); }
-    @Override public void decidirAcao(Personagem jogador) {
-        if (jogador == null || !jogador.estaVivo()) return;
-        /* TODO: Ação especial conforme a fase. */
-    }
+    private static final long serialVersionUID = 1L;
+    public Chefe() { super("Guardiao Chefe", 110, 17); }
+    @Override public void decidirAcao(Personagem jogador) { atacar(jogador, 2); }
 }

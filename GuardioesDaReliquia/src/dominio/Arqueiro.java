@@ -1,7 +1,12 @@
 package dominio;
-/** Classe jogável: Arqueiro. */
+
+/** Arqueiro: dispara uma flecha precisa que causa dano dobrado. */
 public class Arqueiro extends Personagem {
+    private static final long serialVersionUID = 1L;
     public Arqueiro(String nome) { super(nome, 90, 18, 20); }
     @Override public int calcularDano() { return getAtaqueBase(); }
-    @Override public void usarHabilidadeEspecial() { /* TODO: Implementar habilidade de disparo preciso. */ }
+    @Override public int usarHabilidadeEspecial() {
+        gastarRecurso(8);
+        return getAtaqueBase() * 2;
+    }
 }
