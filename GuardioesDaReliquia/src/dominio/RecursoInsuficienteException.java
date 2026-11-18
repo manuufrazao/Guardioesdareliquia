@@ -1,5 +1,5 @@
 package dominio;
-/** Recurso insuficiente para a habilidade. */
+/** Excecao para habilidade sem recurso suficiente. */
 public class RecursoInsuficienteException extends IllegalStateException {
     public RecursoInsuficienteException(String mensagem) { super(mensagem); }
 }
